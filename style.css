@@ -1,0 +1,31 @@
+:root { --bg:#1f1612; --kartu:#2c1f19; --teks:#f6e9dc; --redup:#c9b5a3; --aksen:#f2a65a; --garis:#4a362b; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: linear-gradient(180deg,#3a2418,var(--bg) 280px); color:var(--teks); min-height:100vh; }
+main { max-width: 640px; margin: 0 auto; padding: 24px 16px 40px; }
+.brand { margin:0; color:var(--aksen); font-weight:600; letter-spacing:.04em; }
+h1 { margin:.2em 0 0; font-size:2rem; }
+.sub { margin:.3em 0 1.2em; color:var(--redup); }
+.cuaca { display:flex; gap:14px; align-items:center; background:var(--kartu); border:1px solid var(--garis); border-radius:14px; padding:14px 16px; }
+.besar { font-size:2.4rem; }
+small { color:var(--redup); }
+.alasan { color:var(--aksen); margin:12px 2px; }
+.daftar { list-style:none; padding:0; margin:0; display:grid; gap:12px; }
+.kartu { position:relative; display:flex; gap:14px; background:var(--kartu); border:1px solid var(--garis); border-radius:14px; padding:14px 16px; }
+.kartu .no { position:absolute; top:-8px; left:-8px; width:26px; height:26px; border-radius:50%; background:var(--aksen); color:#2a1a10; font-weight:700; display:grid; place-items:center; font-size:.85rem; }
+.emoji { font-size:2.2rem; line-height:1; }
+.isi h3 { margin:0 0 4px; font-size:1.1rem; }
+.desk { margin:0 0 8px; color:var(--redup); font-size:.92rem; }
+.meta { margin:0; display:flex; justify-content:space-between; font-size:.9rem; }
+.kat { color:var(--redup); }
+.kontrol { margin-top:28px; border-top:1px solid var(--garis); padding-top:18px; }
+.baris { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+select, button { font:inherit; color:var(--teks); background:var(--kartu); border:1px solid var(--garis); border-radius:10px; padding:8px 12px; }
+button { cursor:pointer; }
+button:hover, .chip[aria-pressed="true"] { border-color:var(--aksen); }
+.chip[aria-pressed="true"] { background:#3d2a1e; }
+button:focus-visible, select:focus-visible { outline:2px solid var(--aksen); outline-offset:2px; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; }
+.label-kecil { color:var(--redup); margin:14px 0 8px; font-size:.9rem; }
+.status { min-height:1.2em; color:var(--redup); margin:10px 0 0; font-size:.9rem; }
+.status.galat { color:#ff9b8a; }
+footer { margin-top:28px; color:var(--redup); font-size:.8rem; }
